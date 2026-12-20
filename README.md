@@ -1,5 +1,11 @@
 # vite-react-boilerplate
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build vite-react-boilerplate on Orunbase →](https://orunbase.com/baselines/vite-react-boilerplate/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 Vercel's [Vite - React](https://github.com/vercel/examples/tree/main/framework-boilerplates/vite-react)
 template — create-vite's React and TypeScript welcome page, with the Vite and
 React logos, its counter and its HMR hint — on Vite 5 and React 18 as the
